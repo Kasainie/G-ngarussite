@@ -28,7 +28,7 @@ const About = () => {
 
   const teamMembers = [
     {
-      name: "Sarah Kimani",
+      name: "Emmanuel Lenakula",
       role: "Founder & Managing Director",
       description: "With over 10 years in business management, Sarah leads our vision of community empowerment through knowledge and technology."
     },
@@ -71,7 +71,7 @@ const About = () => {
                   </div>
                   <h2 className="text-3xl font-bold mb-4">Our Story</h2>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    Founded in 2018, Ngarus Ventures Limited began as a small bookshop with a vision to make quality books accessible to our community. Over the years, we've evolved to include comprehensive cyber services, becoming a one-stop destination for knowledge and digital solutions.
+                    Founded in 2023, Ngarus Ventures Limited began as a small bookshop with a vision to make quality books accessible to our community. Over the years, we've evolved to include comprehensive cyber services, becoming a one-stop destination for knowledge and digital solutions.
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
                     Our journey has been driven by a simple belief: that access to knowledge and technology can transform lives and communities. Today, we proudly serve hundreds of customers daily, from students and professionals to small businesses and entrepreneurs.
